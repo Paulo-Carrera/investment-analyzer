@@ -1,12 +1,16 @@
-def greet():
-    print("Welcome to Trading Platform!")
+while True:
+    print("\n1. Analyze Stock")
+    print("2. Risk Calculator")
+    print("3. Exit")
 
-greet()
+    choice = input("Choose: ")
 
-print("\n1. Analyze Stock")
-print("2. Risk Calculator")
-print("3. Exit")
+    if choice == "1":
+        ticker = input("Enter ticker: ")
+        print(f"Analyzing {ticker}")
 
-choice = input("\nSelect Option: ")
+    elif choice == "2":
+        print("Risk calculator coming soon")
 
-print(f"You selected {choice}")
+    elif choice == "3":
+        break
