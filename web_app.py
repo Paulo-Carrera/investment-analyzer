@@ -234,6 +234,7 @@ def home():
             # Overall Assessment
 
             if investment_score >= 8:
+                signal = "BUY",
                 overall_summary = (
                     f"{company} currently receives an Investment Score of "
                     f"{investment_score}/10. The stock shows a {trend.lower()} trend, "
@@ -242,6 +243,7 @@ def home():
                 )
 
             elif investment_score >= 5:
+                signal = "WATCH",
                 overall_summary = (
                     f"{company} currently receives an Investment Score of "
                     f"{investment_score}/10. The stock displays mixed signals. "
@@ -249,6 +251,7 @@ def home():
                 )
 
             else:
+                signal = "AVOID",
                 overall_summary = (
                     f"{company} currently receives an Investment Score of "
                     f"{investment_score}/10. The stock shows elevated risk or weaker trend signals. "
@@ -256,6 +259,7 @@ def home():
                 )
 
             results = {
+                "signal": signal,
                 "ticker": ticker,
                 "company": company,
                 "price": round(current_price, 2),

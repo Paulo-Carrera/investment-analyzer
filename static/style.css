@@ -379,3 +379,14 @@ button:hover {
 .real-chart {
     width: 100%;
 }
+
+.signal-badge {
+
+    margin-top: 15px;
+
+    font-size: 1.2rem;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
